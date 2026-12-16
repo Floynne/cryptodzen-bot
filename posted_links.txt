@@ -794,3 +794,4 @@ https://forklog.com/news/dlya-uzlov-thorchain-predlozhili-dobavit-filtr-adresov
 https://habr.com/ru/articles/1119530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119530
 https://forklog.com/news/ai/krestnyj-otets-ii-predupredil-ob-ugroze-paralicha-krupnyh-bankov
 https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude
+https://forklog.com/google-soglasilas-vyplatit-1-mlrd-iz-za-ii-funktsij-v-shkolnom-poiske

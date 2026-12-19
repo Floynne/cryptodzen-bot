@@ -803,3 +803,4 @@ https://habr.com/ru/articles/1121726/?utm_source=habrahabr&utm_medium=rss&utm_ca
 https://habr.com/ru/articles/1121918/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121918
 https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu
 https://habr.com/ru/articles/1121674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121674
+https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti

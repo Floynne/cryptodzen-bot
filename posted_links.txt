@@ -811,3 +811,4 @@ https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii
 https://forklog.com/news/canton-network-vnedrila-postkvantovuyu-zashhitu-tranzaktsij
 https://habr.com/ru/articles/1122820/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122820
 https://forklog.com/news/ottok-eth-iz-tornado-cash-uskorilsya-posle-preduprezhdeniya-dzhastina-drejka
+https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity
